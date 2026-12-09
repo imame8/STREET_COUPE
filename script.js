@@ -1,12 +1,3 @@
-document.querySelectorAll('a[href^="#"]').forEach((link) => {
-  link.addEventListener('click', (event) => {
-    const destination = document.querySelector(link.getAttribute('href'));
-    if (!destination) return;
-    event.preventDefault();
-    destination.scrollIntoView({ behavior: 'smooth' });
-  });
-});
-
 const cutImageByName = {
   "Dégradé bas": ["degrade-bas-profil.jpg", "degrade-bas-dos.jpg"],
   "Dégradé moyen": ["degrade-moyen-profil.jpg", "degrade-moyen-dos.jpg"],
@@ -168,9 +159,3 @@ document.addEventListener("click", (event) => {
   button.setAttribute("aria-label", actionLabel);
 });
 
-document.querySelectorAll(".service-one, .service-two").forEach((service) => {
-  service.addEventListener("click", (event) => {
-    event.preventDefault();
-    window.location.assign(new URL("./coupes.html", document.baseURI).href);
-  });
-});
