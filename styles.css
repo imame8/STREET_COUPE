@@ -73,8 +73,10 @@
 .catalog-cut-card.has-cut-image.compact-title h3{font-size:16px}
 
 /* Keyboard access and reduced motion. */
+.glow{right:0;max-width:100%}
 .skip-link{position:absolute;top:8px;left:8px;z-index:100;padding:12px 16px;background:#fff;color:#090c10;border-radius:8px;transform:translateY(-160%)}
 .skip-link:focus{transform:none}
 a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid #9cc5e2;outline-offset:4px}
 main{scroll-margin-top:12px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
